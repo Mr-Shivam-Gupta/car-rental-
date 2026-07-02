@@ -1,0 +1,194 @@
+Car Rental Management System (MERN Stack) - Complete BRD
+Version 1.0
+1. Executive Summary
+A complete Car Rental Management System for managing vehicle rentals provided to companies and their employees.
+Business Flow: Owner → Vehicle → Company → Employee → Booking → Duty Slip → Invoice → Payment → Owner Settlement.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 1. Executive Summary.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 1. Executive Summary.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 1. Executive Summary.
+2. Objectives
+Digitize vehicle booking, duty slips, invoicing, GST billing, collections, owner settlements, vehicle utilization and reporting.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 2. Objectives.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 2. Objectives.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 2. Objectives.
+3. Stakeholders
+Business Owner, Accountant, Billing Executive, Driver, Company Representative, Vehicle Owner.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 3. Stakeholders.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 3. Stakeholders.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 3. Stakeholders.
+4. User Roles
+Single Login (Admin) for Phase-1. Future roles: Accountant, Billing Executive, Driver, Owner Portal.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 4. User Roles.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 4. User Roles.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 4. User Roles.
+5. Business Workflow
+Vehicle Owner Registration → Vehicle Registration → Company Registration → Employee Registration → Booking Creation → Vehicle Assignment → Duty Slip → Invoice → Payment → Settlement.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 5. Business Workflow.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 5. Business Workflow.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 5. Business Workflow.
+6. Masters
+Company, Employee, Vehicle Owner, Vehicle, Driver, Location, Route, Rate Card, GST, Expense Type, Payment Mode, Bank Accounts.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 6. Masters.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 6. Masters.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 6. Masters.
+7. Company Module
+Manage corporate customers, GST details, branches, contacts, billing cycle and contracts.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 7. Company Module.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 7. Company Module.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 7. Company Module.
+8. Employee Module
+Manage company employees who use rental services.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 8. Employee Module.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 8. Employee Module.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 8. Employee Module.
+9. Vehicle Owner Module
+Track third-party vehicle owners and settlements.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 9. Vehicle Owner Module.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 9. Vehicle Owner Module.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 9. Vehicle Owner Module.
+10. Vehicle Module
+Vehicle details, RC, Insurance, Permit, Fitness, Pollution, Maintenance.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 10. Vehicle Module.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 10. Vehicle Module.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 10. Vehicle Module.
+11. Driver Module
+Driver details, license, attendance, assignments.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 11. Driver Module.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 11. Driver Module.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 11. Driver Module.
+12. Rate Card Engine
+Company-wise, employee-wise, location-wise, hourly, daily, outstation, airport and package rates.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 12. Rate Card Engine.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 12. Rate Card Engine.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 12. Rate Card Engine.
+13. Booking Module
+Create booking requests and assign vehicles/drivers.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 13. Booking Module.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 13. Booking Module.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 13. Booking Module.
+14. Duty Slip Module
+Capture opening/closing time, KM, route, tolls, parking, DA and remarks.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 14. Duty Slip Module.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 14. Duty Slip Module.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 14. Duty Slip Module.
+15. Billing Module
+Generate GST invoices from duty slips with SGST/CGST/IGST calculations.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 15. Billing Module.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 15. Billing Module.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 15. Billing Module.
+16. Payment Module
+Track partial/full payments, payment modes, outstanding balances.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 16. Payment Module.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 16. Payment Module.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 16. Payment Module.
+17. Owner Settlement
+Calculate payable amount to vehicle owners after deductions.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 17. Owner Settlement.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 17. Owner Settlement.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 17. Owner Settlement.
+18. Expense Management
+Fuel, service, toll, maintenance, challan and miscellaneous expenses.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 18. Expense Management.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 18. Expense Management.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 18. Expense Management.
+19. Reports
+Invoice reports, payment reports, utilization, GST, profitability and settlement reports.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 19. Reports.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 19. Reports.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 19. Reports.
+20. Dashboard
+Revenue, pending payments, active vehicles, duty status and utilization analytics.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 20. Dashboard.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 20. Dashboard.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 20. Dashboard.
+21. Notifications
+Email and WhatsApp notifications for invoices and reminders.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 21. Notifications.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 21. Notifications.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 21. Notifications.
+22. Document Management
+Store RC, insurance, permits, invoices and receipts.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 22. Document Management.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 22. Document Management.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 22. Document Management.
+23. Audit Logs
+Track all create/update/delete activities.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 23. Audit Logs.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 23. Audit Logs.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 23. Audit Logs.
+24. Database Design
+Core Collections: users, companies, employees, vehicleOwners, vehicles, drivers, bookings,
+dutySlips, invoices, payments, settlements, expenses, rateCards.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 24. Database Design.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 24. Database Design.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 24. Database Design.
+25. MongoDB Collections
+
+users
+companies
+employees
+vehicleOwners
+vehicles
+drivers
+locations
+rateCards
+bookings
+dutySlips
+invoices
+invoiceItems
+payments
+settlements
+expenses
+activityLogs
+documents
+
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 25. MongoDB Collections.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 25. MongoDB Collections.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 25. MongoDB Collections.
+26. API Modules
+Auth APIs, Company APIs, Employee APIs, Vehicle APIs, Booking APIs, Duty APIs, Invoice APIs, Payment APIs, Reports APIs.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 26. API Modules.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 26. API Modules.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 26. API Modules.
+27. MERN Architecture
+Frontend: React.js
+Backend: Node.js + Express.js
+Database: MongoDB
+Authentication: JWT
+State Management: Redux Toolkit
+Storage: AWS S3
+PDF: PDFKit
+Excel: ExcelJS
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 27. MERN Architecture.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 27. MERN Architecture.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 27. MERN Architecture.
+28. Security
+JWT Authentication, Role Permissions, Audit Logs, Input Validation, Rate Limiting, Backup Strategy.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 28. Security.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 28. Security.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 28. Security.
+29. Future Enhancements
+Mobile App, GPS Tracking, Fuel Sensors, Driver App, Customer Portal, SaaS Multi-Tenant Version.
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 29. Future Enhancements.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 29. Future Enhancements.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 29. Future Enhancements.
+30. Development Plan
+Phase 1: Masters
+Phase 2: Booking & Duty Slip
+Phase 3: Billing & Payments
+Phase 4: Reports
+Phase 5: Mobile & SaaS Features
+Detailed requirement 1: Business validations, workflow rules, UI requirements, reports and audit requirements for 30. Development Plan.
+Detailed requirement 2: Business validations, workflow rules, UI requirements, reports and audit requirements for 30. Development Plan.
+Detailed requirement 3: Business validations, workflow rules, UI requirements, reports and audit requirements for 30. Development Plan.
+Detailed MongoDB Schema
+companies: _id,name,gstNo,address,contactPerson,mobile,email,status
+employees: _id,companyId,name,mobile,designation,status
+vehicleOwners: _id,name,mobile,address,bankDetails
+vehicles: _id,ownerId,vehicleNo,model,type,status
+drivers: _id,name,mobile,licenseNo,status
+bookings: _id,companyId,employeeId,vehicleId,driverId,bookingDate
+dutySlips: _id,bookingId,openingKm,closingKm,openingTime,closingTime
+invoices: _id,invoiceNo,dutySlipId,taxableAmount,gst,total
+payments: _id,invoiceId,paymentMode,amount,paymentDate
+settlements: _id,ownerId,invoiceId,payableAmount,paidAmount
